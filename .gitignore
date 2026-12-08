@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+.fim-baseline.json
+*.fim-report.json
